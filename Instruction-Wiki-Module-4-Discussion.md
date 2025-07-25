@@ -22,6 +22,7 @@ Installing Android SDK: Step-by-Step for First-Time Developers
 What You’ll Need:
 
 •	A desktop or laptop (Windows, macOS, or Linux), with at least 8GB RAM
+
 •	Reliable internet connection
 
 Step 1: Download Android Studio
@@ -64,8 +65,12 @@ Success in today’s app development world is more about bringing together busin
 References
 
 Cognizant. (2020). 10 key digital infrastructure considerations. https://www.cognizant.com/whitepapers/10-key-digital-infrastructure-considerations-codex3520.pdf
+
 Google. (2023). Design guidelines for conversation apps. https://designguidelines.withgoogle.com/conversation/
+
 Google. (2023). Interactive Canvas sample walkthrough. https://developers.google.com/assistant/interactivecanvas/sample-walkthrough
+
 Mockplus. (2023). Android app design: Everything you need to know. https://www.mockplus.com/blog/post/android-app-design
+
 TechBeacon. (2020). 5 steps to building a cloud-ready application architecture. https://techbeacon.com/enterprise-it/5-steps-building-cloud-ready-application-architecture
 
